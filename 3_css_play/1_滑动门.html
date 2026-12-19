@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+        }
+        .slide{
+            width: 234px;
+            height: 420px;
+            background-color: rgba(105, 101, 101, 0.6);
+            padding: 20px 0;
+            margin: 100px;
+            position: relative;
+        }
+        .slide ul{
+            list-style: none;
+        }
+        .slide ul li{
+            width: 100%;
+            height: 42px;
+            line-height: 42px;
+            text-align: left;
+            padding-left: 30px;
+            box-sizing: border-box;
+        }
+        .slide ul li a{
+            display: inline-block;
+            text-decoration: none; 
+            color: white;
+            background-color: transparent;
+        }
+
+        .slide ul li:hover{
+            background-color: #ff6900;
+        }
+        .slide-list{
+            width: 992px;
+            height: 440px;
+            background-color: rgb(250, 240, 240);
+            position: absolute;
+            top: 0;
+            left: 234px;
+            padding-left: 30px;
+            padding-top: 20px;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+            display: none;
+        }
+        .slide ul li:hover > .slide-list{
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <!-- 滑动门的结构 --> 
+     <div class="slide">
+        <ul>
+            <li>
+                <a href="#">手机</a>
+                <div class="slide-list">Xiaomi 数字旗舰</div>
+            </li>
+            <li>
+                <a href="#">电视</a>
+                <div class="slide-list">S Pro RGB-Mini LED</div>
+            </li>
+            <li>
+                <a href="#">笔记本</a>
+                <div class="slide-list">REDMI Book 14 2027</div>
+            </li>
+        </ul>
+     </div>
+</body>
+</html>
