@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 align="left">一级标题</h1>
+    <h2 align="center">二级标题</h2>
+    <h3 align="right">三级标题</h3>
+    <h4>四级标题</h4>
+    <h5>五级标题</h5>
+    <h6>六级标题</h6>
+
+    <p>这里是段落</p>
+    <hr color="green" width="500px" size="6" align="left"/>
+    <p>新段落（换行）</p>
+    <p>段落1（不产生新段落的换行）<br>通过添加br单标签</p>
+    <p>段落2（不产生新段落的换行）<br />或通过添加br /单标签</p>
+
+    <img src="src/deer.svg" alt="鹿" title="bird" width="100px" height="100px">
+    <img src="https://iconfont.alicdn.com/p/illus_3d/file/3Qcs2s9lPGRr/2f68ba68-814f-434b-85f7-3ae3f37c453f.png" alt="🌲" title="tree" width="200px" height="200px">
+
+    <a href="https://www.iconfont.cn/">超链接文本</a>
+    <a href="https://www.iconfont.cn/search/index?searchType=icon&q=%E5%8A%A8%E7%89%A9&page=1&tag=complex">
+        <img src="src/tiger.svg" alt="虎" title="tiger" width="100px" height="100px">
+    </a>
+
+    <p>常见的6种<b>文本效果</b>:</p>
+    <p>
+        <em>着重文字</em>
+        <b>粗体字</b>
+        <i>斜体字</i>
+        <strong>加重语气</strong>
+        <del>删除字</del>
+        <span>无特定含义</span>
+    </p>
+
+    <p>嵌套的有序列表：</p>
+    <ol>
+        <li> 水果
+            <ul type="square">
+                <li>苹果</li>
+                <li>橘子</li>
+                <li>香蕉</li>
+            </ul>
+        </li>
+
+        <li> 蔬菜
+            <ul type="square">
+                <li>白菜</li>
+                <li>花菜</li>
+            </ul>
+        </li>
+    </ol>
+
+
+    <p> 无序列表：
+        <ul type="circle">
+            <li>成都</li>
+            <li>重庆</li>
+            <li>长沙</li>
+        </ul>
+    </p>
+
+
+    <p> 合并单元格前：
+        <table border="1" width="500" height="100">
+            <tr>
+                <td>单元格1</td>
+                <td>单元格2</td>
+                <td>单元格3</td>
+                <td>单元格4</td>
+            </tr>
+            <tr>
+                <td>单元格5</td>
+                <td>单元格6</td>
+                <td>单元格7</td>
+                <td>单元格8</td>
+            </tr>
+            <tr>
+                <td>单元格9</td>
+                <td>单元格10</td>
+                <td>单元格11</td>
+                <td>单元格12</td>
+            </tr>
+            <tr>
+                <td>单元格13</td>
+                <td>单元格14</td>
+                <td>单元格15</td>
+                <td>单元格16</td>
+            </tr>
+        </table>
+    </p>
+
+    <p> 合并单元格后：
+        <table border="1" width="500" height="100">
+            <tr>
+                <td colspan="2">单元格1、2</td>
+                <td>单元格3</td>
+                <td>单元格4</td>
+            </tr>
+            <tr>
+                <td rowspan="3">单元格5、9、13</td>
+                <td rowspan="2">单元格6、10</td>
+                <td>单元格7</td>
+                <td>单元格8</td>
+            </tr>
+            <tr>
+                <td colspan="2" rowspan="2">单元格11、12、16、17</td>
+            </tr>
+            <tr>
+                <td>单元格14</td>
+            </tr>
+        </table>
+    </p>
+
+    <p> 表单:
+        <form action="https://www.bilibili.com/" name="input" method="get" >
+            用户名: <input type="text" name="user">
+            密码: <input type="password" name="pwd">
+            <input type="submit" value="登录">
+        </form>
+    </p>
+
+    <div id="header"></div>
+    <div id="nav"></div>
+    <div id="article">
+        <div id="section"></div>
+    </div>
+    <div id="slider"></div>
+    <div id="footer"></div>
+
+    <header></header>
+    <nav></nav>
+    <article>
+        <section></section>
+    </article>
+    <aside></aside>
+    <footer></footer>
+
+</body>
+</html>
