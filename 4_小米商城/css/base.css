@@ -1,0 +1,516 @@
+/* 去除超链接样式 */
+a {
+  text-decoration: none;
+}
+
+body {
+  font: 14px/1.5 Helvetica Neue, Helvetica, Arial, Microsoft Yahei,
+    Hiragino Sans GB, Heiti SC, WenQuanYi Micro Hei, sans-serif;
+  color: #333;
+  text-align: center;
+}
+
+/* 黑色导航 start */
+.black-nav{
+  width: 100%;
+  height: 40px;
+  line-height: 40px;
+  background-color: #333;
+  font-size: 12px;
+  position: relative;   /* 原来它是 static，单写 z-index 是无效的，这是关键 */
+  z-index: 1000;
+}
+
+.wrap{
+  width: 1226px;
+  margin: 0 auto;
+}
+.black-nav a{
+  color: #b0b0b0;
+}
+
+.black-nav .wrap .black-nav-left{
+  float: left;
+}  
+.black-nav .wrap .black-nav-right{
+  float: right;
+}  
+
+.black-nav .wrap li{
+  float: left;
+  position: relative;
+}
+.black-nav .wrap li span{
+  color: #424242;
+  margin: 0 6px;
+}
+
+.download{
+  width: 124px;
+  height: 0px;
+  background-color: #fff;
+  box-shadow: 0 1px 5px #aaa;
+  position: absolute;
+  top: 40px;
+  left: 50%;
+  margin-left: -62px;
+  overflow: hidden;
+  transition: height 0.2s ease;
+}
+.download img{
+  width: 90px;
+  margin: 18px auto 0;
+}
+.download p{
+  color:#333;
+  font-size: 13px;
+  line-height: 14px;
+}
+.stri{
+  width: 0;
+  height: 0;
+  border-bottom: 8px solid #fff;
+  border-left: 8px solid transparent;
+  border-right: 8px solid transparent;
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  margin-left: -8px;
+  display: none;
+}
+.black-nav-left li:hover>a{
+  color: white;
+}
+.black-nav-right li:not(.cart):hover>a{
+  color: white;
+}
+.black-nav-left li:hover>.download{
+  height: 148px;
+}
+.black-nav-left>li:hover>.stri{
+  display: block;
+}
+
+.cart{
+  width: 120px;
+  height: 40px;
+  background-color: #424242;
+  margin-left: 25px;
+}
+.cart:hover{
+  background-color: #fff;
+}
+.cart:hover>a{
+  color: #ff6700;
+}
+.cart i{
+  font-style: normal;
+  margin-right: 3px;
+}
+.cart-list{
+  width: 316px;
+  height: 0;
+  background-color: #fff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+  position: absolute;
+  right: 0;
+  top: 40px;
+  color: #424242;
+  overflow: hidden;
+  line-height: 100px;
+  transition: height 0.2s ease;
+}
+.cart:hover>.cart-list{
+  height: 100px;
+}
+/* 黑色导航 end */
+
+/* 白色导航 start */
+.white-nav{
+  width: 100%;
+  height: 100px;
+  background-color: #fff;
+  position: relative;
+}
+.logo{
+  width: 55px;
+  height: 55px;
+  float: left;
+  margin-top: 10px;
+  margin-right: 179px;
+}
+.logo .iconfont{
+  font-size: 55px;
+  color: #ff6700;
+  overflow: hidden;
+  transition: transform 0.1s ease;
+  display: inline-block;
+}
+.logo:hover>.iconfont{
+  transform: translateX(0.5px);
+}
+.nav-bar{
+  width: 696px;
+  height: 100px;
+  line-height: 100px;
+  float: left;
+}
+.nav-bar li{
+  float: left;
+}
+.nav-bar li a{
+  color: #333;
+  font-size: 16px;
+  padding: 0 10px;
+  line-height: 24px;
+}
+.nav-bar li a:hover{
+  color: #ff6700;
+}
+.nav-search{
+  width: 296px;
+  height: 100px;
+  float: right;
+}
+.search input{
+  width: 244px;
+  height: 50px;
+  float: left;
+  font-size: 15px;
+  border: 1px solid #e0e0e0;
+  box-sizing: border-box;
+  margin-top: 25px;
+  padding: 0 10px;
+  outline: none;
+  border-right: 0;
+  transition: border-color 0.2s ease;
+}
+.search button{
+  width: 52px;
+  height: 50px;
+  float: right;
+  background-color: #fff;
+  border: 1px solid #e0e0e0;
+  margin-top: 25px;
+  font-weight: 800;
+  transition: border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+.search input:hover, .search:hover button{
+  border-color: #424242;
+}
+.search button:hover{
+  color: #fff;
+  background-color: #ff6700;
+  border-color: #ff6700;
+}
+
+.nav-bar-list{
+  width: 100%;
+  height: 229px;
+  max-height: 0;;
+  background-color: #fff;
+  box-shadow: 0 3px 4px rgba(0,0,0,0.1);
+  position: absolute;
+  left: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease-in-out;
+  z-index: 900;
+}
+
+.nav-bar-list li{
+  line-height: normal;
+}
+.nav-bar-list .name{
+  font-size: 12px;
+  color: #333;
+  margin: 0 0 4px 0;
+}
+.nav-bar-list .price{
+  font-size: 12px;
+  color: #ff6700;
+}
+
+.nav-bar-list .img-box{
+  border-right: 2px solid rgba(176, 176, 176, 0.5);
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+.nav-bar-list .img-box img {
+  width: 80%;
+  height: 80%;
+}
+.nav-bar li:hover>.nav-bar-list{
+  max-height: 229px;
+  border-top: 1px solid rgba(176, 176, 176, 0.5);
+}
+/* 白色导航 end */
+
+/* banner start */
+.banner{
+  width: 100%;
+  height: 460px;
+  padding-top: 1px;
+}
+.banner>.wrap{
+  position: relative;
+}
+.banner-img{
+  width: 100%;
+}
+.slide{
+  width: 234px;
+  height: 420px;
+  padding: 20px 0;
+  background-color: rgba(105, 101, 101, 0.6);
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+.slide>ul>li{
+  height: 42px;
+  line-height: 42px;
+  text-align: left;
+  padding-left: 30px;
+  font-size: 14px;
+}
+.slide>ul>li>a{
+  color: #fff;
+}
+.slide i{
+  float: right;
+  color: #fff;
+  padding-right: 20px;
+}
+.slide>ul>li:hover{
+  background-color: #ff6700;
+}
+.button{
+  width: 41px;
+  height: 69px;
+  color: #b0b0b0;
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  top: 42%;
+  transition: background-color 0.2s ease;
+}
+.button i{
+  font-size: 32px;
+}
+.button.last{
+  left: 234px; 
+}
+.button.next{
+  right: 0;
+}
+.button:hover{
+  background-color: #424242;
+}
+
+.slide-list{
+  width: 496px;
+  height: 460px;
+  background-color: #fff;
+  border: 1px solid #e0e0e0;
+  border-left: none;
+  box-sizing: border-box;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.18);
+  position: absolute;
+  top: 0;
+  left: 234px;
+  z-index: 900;
+  display: none;
+}
+.slide-list ul{
+  width: 100%;
+}
+.slide-list ul li{
+  width: 240px;
+  height: 76px;
+  float: left;
+  padding: 18px 0 18px 20px;
+  box-sizing: border-box;
+  line-height: 76px;
+}
+.slide-list img{
+  width: 40px;
+  margin-right: 10px;
+}
+.slide-list span{
+  color: #333;
+  font-size: 14px;
+  position: relative;
+  top: -14px;
+}
+.slide li:hover .slide-list{
+  display: block;
+}
+.slide-list li:hover span{
+  color: #ff6700;
+}
+/* banner end */
+
+/* 广告 start */
+.ad{
+  width: 100%;
+  height: 170px;
+  padding: 14px 0;
+  background-color: white;
+  margin-bottom: 14px;
+}
+.ad-aside{
+  width: 234px;
+  height: 170px;
+  background-color: #5f5750;
+  padding: 3px;
+  box-sizing: border-box;
+  font-size: 12px;
+  float: left;
+}
+.ad-aside li{
+  float: left;
+  /* 234-6=228, 228/3=76 */
+  width: 76px;
+  /* 170-6=164, 164/3=82 */
+  height: 82px;
+  padding-top: 12px;
+  box-sizing: border-box;
+  opacity: 0.7;
+  transition: all 0.2s ease-in-out;
+}
+.ad-aside i{
+  font-size: 22px;
+  margin-bottom: 1px;
+  display: block;
+  color: #fff;
+
+}
+.ad-aside p{
+  color: #fff;
+}
+.ad-aside li:hover{
+  opacity: 1;
+}
+
+.ad-img{
+  width: 316px;
+  height: 170px;
+  margin-left: 14.6px;
+  float: left;
+}
+.ad-img img{
+  width: 100%;
+}
+
+/* 广告 end */
+
+/* 内容模块 start */
+.content{
+  width: 100%;
+  background-color: rgb(245, 245, 245);
+  overflow: hidden;
+  padding: 4px 0 12px;
+}
+.wide-ad{
+  width: 100%;
+  height: 120px;
+  margin: 22px 0;
+}
+.wide-ad img{
+  width: 100%;
+}
+/* 手机模块 start */
+.box-hd{
+  color: #333;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.box-hd .title{
+  font-size: 22px;
+  font-weight: 200;
+  line-height: 58px;
+}
+.box-hd .more {
+  font-size: 16px;
+}
+.box-hd a, .box-hd i{
+  color: inherit;
+  transition: color 0.2s;
+}
+.box-hd i{
+  font-size: 18px;
+  margin-left: 6px;
+}
+.more:hover{
+  color: #ff6700;
+}
+
+.phone-box{
+  width: 100%;
+  height: 614px;
+}
+.phone-box-left{
+  width: 234px;
+  height: 614px;
+  float: left;
+}
+.phone-box-left img{
+  width: 100%;
+}
+.phone-box-right{
+  width: 992px;
+  height: 614px;
+  float: left;
+}
+.item{
+  /* 14*4=56, (992-56)/4=234 */
+  width: 234px;
+  height: 300px;
+  margin: 0 0 14px 14px;
+  background-color: #fff;
+  padding: 20px 0;
+  box-sizing: border-box;
+  float: left;
+  transition: all 0.2s linear;
+}
+.item:hover{
+  transform: translateY(-2px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+.item-img{
+  width: 160px;
+  margin-bottom: 19px;
+}
+.item-name{
+  width: 214px;
+  height: 21px;
+  color: #333;
+  line-height: 21px;
+  margin: 0 auto 2px;
+}
+.item-desc{
+  width: 214px;
+  height: 18px;
+  color: #b0b0b0;
+  font-size: 12px;
+  line-height: 18px;
+  margin: 0 auto 10px;
+  /* 单行文字溢出省略 */
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.item-price{
+  color: #ff6700;
+  font-size: 14px;
+}
+.item-price span{
+  color: #b0b0b0;
+  text-decoration: line-through;
+  margin-left: 7px;
+}
+
+/* 手机模块 end */
+/* 内容模块 end */
