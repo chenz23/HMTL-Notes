@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* 全局选择器 */
+        *{
+            color:dimgrey;
+            font-size: 20px;
+        }
+        
+        /* 合并选择器 */
+        h1,h2{
+            background-color: bisque;
+        }
+        .c1,.c2{
+            background-color: lightskyblue;
+        }
+        
+        /* 其他选择器 */
+        span{
+            color:orangered;
+        }
+        .c1{
+            text-align: center;
+        }
+        .c2{
+            color:blueviolet;
+        }
+        #mytitle{
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <!-- 标签选择器 -->
+    <h3>三级标题</h3>
+    <p>内部样式方案</p>
+    <p style="color:orangered;">内联样式方案</p>
+    <p>学完<span>html</span>，继续学css</p>
+
+    <!-- 类选择器 -->
+    <h2 class="c1 c2">二级标题-c1+c2</h2>
+    <p class="c1">段落-c1类</p>
+
+    <!-- ID选择器 -->
+    <h3 id="mytitle">我的三级标题-id</h3>
+
+    <!-- 合并选择器 -->
+    <h1>一级标题-合并选择</h1>
+    <h2>二级标题-合并选择</h2>
+
+</body>
+</html>
