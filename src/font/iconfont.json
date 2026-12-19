@@ -1,0 +1,23 @@
+{
+  "id": "",
+  "name": "",
+  "font_family": "iconfont",
+  "css_prefix_text": "icon-",
+  "description": "",
+  "glyphs": [
+    {
+      "icon_id": "47390274",
+      "name": "241_创作",
+      "font_class": "a-241_chuangzuo",
+      "unicode": "e9cc",
+      "unicode_decimal": 59852
+    },
+    {
+      "icon_id": "47390291",
+      "name": "241_用户画像",
+      "font_class": "a-241_yonghuhuaxiang",
+      "unicode": "e9cd",
+      "unicode_decimal": 59853
+    }
+  ]
+}
